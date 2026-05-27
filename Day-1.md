@@ -1,6 +1,5 @@
-## DAY 1
+## DAY 1 
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+We started working on our project, completing the body and basic codes.
+We learned about basic woodworking tools and soldering.
 ___
