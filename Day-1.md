@@ -6,10 +6,12 @@ We started working on our project on the first day. We initiated the process by 
 
 <img width="400" height="500" alt="circuitV1" src="https://github.com/user-attachments/assets/5899e7d8-143c-45f9-9bff-234f6b4aea70" />
 
-Then we learned about basic woodworking tools and soldering.
+Then we learned about the basic woodworking tools such as saws, chisels, clamps, mallets, measuring tools and sand paper. Lastly we learnt how to do soldering, the four steps in it and the things we need to take care of. Then we used that knowledge to solder the components on a maker badge.
 
 <img width="400" height="600" alt="woodWork" src="https://github.com/user-attachments/assets/8cada47e-7f67-47c3-86b5-5da863adfbfe" />
 
 <img width="400" height="600" alt="solder" src="https://github.com/user-attachments/assets/8673f6cb-1f18-4788-adbe-fa0d3b5789c2" />
+
+<img width="357" height="419" alt="badge" src="https://github.com/user-attachments/assets/54a7bd2a-e900-4c73-82d5-57df8630578d" />
 
 ___
