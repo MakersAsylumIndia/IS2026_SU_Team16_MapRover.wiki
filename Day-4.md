@@ -1,6 +1,4 @@
 ## DAY 4
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today, we continued working on our project and focused mainly on integrating the LiDAR system. After several tests and adjustments, we successfully managed to get the LiDAR functioning properly. The sensor readings were working as expected, which was a major step forward for the project. However, while testing the setup, we encountered a few issues related to the battery and power supply. These problems affected the stability of the system and required additional troubleshooting. We spent time identifying the cause of the issue and making the necessary corrections to ensure smooth operation. Once the hardware-related problems were addressed, we proceeded to work on the coding and software integration. By the end of the session, we completed the required code and finalized the core functionality of the project.
+
