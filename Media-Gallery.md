@@ -1,11 +1,18 @@
 ## 📸 Images
+<img width="1200" height="1600" alt="roverMoving" src="https://github.com/user-attachments/assets/ab6e5932-f524-4cae-abfa-bca45b0b1fb6" />
 
-> _Upload at least 2–3 images of your working prototype in this Page._
+<img width="1200" height="1600" alt="roverView1" src="https://github.com/user-attachments/assets/9ce90a28-116f-4528-86ab-786c5e8b8ba0" />
 
 ---
 
 ## 🎥 Videos
 
-> _Upload a demo video in MP4 format in this page or add a YouTube/Drive link here._
+
+https://github.com/user-attachments/assets/42b62ef2-944e-43d2-9881-93b2d01348d5
+
+
+
+https://github.com/user-attachments/assets/6588cc78-db00-4504-b361-ea78bdc219a9
+
 
 ---
